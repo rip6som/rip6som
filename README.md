@@ -1,5 +1,10 @@
-## Sup
-Python programmer. 16 yo
+## Hey, I'm ripsom.
+Python Developer · Switzerland 🇨🇭
+
+Building useful software, automation tools and backend applications.
+Python
+Automation
+Backend
 
 ## Hard Skills:
   - Python, OOP, Algorithms;
