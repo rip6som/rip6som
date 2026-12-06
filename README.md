@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="./assets/banner/pixel-workshop.png" alt="Pixel-art night scene of a cozy programmer's workshop: a desk with a retro computer showing a terminal, a small plant, and a window with a starry sky" width="100%">
+<img src="https://stockcake.com/i/midnight-pixel-workspace_2376514_1401597" alt="Pixel-art night scene of a cozy programmer's workshop: a desk with a retro computer showing a terminal, a small plant, and a window with a starry sky" width="100%">
 
 # ripsom
 
