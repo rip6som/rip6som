@@ -1,5 +1,5 @@
 ## Sup
-Python programmer. 14 yo
+Python programmer. 16 yo
 
 ## Hard Skills:
   - Python, OOP, Algorithms;
